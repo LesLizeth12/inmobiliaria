@@ -1,0 +1,48 @@
+.control-section-tour-travel-package h3.accordion-section-title {
+  line-height: 30px;
+}
+#customize-theme-controls .control-panel-themes>.accordion-section-title, 
+#customize-theme-controls .control-panel-themes>.accordion-section-title:hover{
+  margin: 0;
+}
+.control-section-tour-travel-package h3.accordion-section-title a{
+  float: right;
+}
+li#customize-control-tour_travel_package_phone button,li#customize-control-tour_travel_package_opening_time button  {
+    display: none;
+}
+#accordion-section-tour_travel_package_upgrade_pro h3 a{
+  background: #f0923c;
+  border-color: #ff7d1d;
+  outline-color:#ff7d1d !important;
+}
+#accordion-section-tour_travel_package_upgrade_pro h3 {
+  color: #50575e !important;
+  background-color: #fff !important;
+}
+#accordion-section-tour_travel_package_upgrade_pro h3 a:hover{
+  background: #2f354d;
+  border-color: #2f354d;
+  outline-color:#2f354d !important;
+}
+#accordion-section-tour_travel_package_documentation h3 a{
+  width: 100%;
+  padding: 6px;
+  margin-top: 6px;
+  font-size: 15px !important;
+  background: #2271b1;
+}
+#accordion-section-tour_travel_package_documentation {
+  display: inline-grid;
+  width: 100%;
+  text-align: center;
+}
+#customize-controls .customize-pane-parent{
+  overflow-x: hidden;
+}
+#customize-theme-controls .accordion-section-title:has(a):after{
+  display: none !important;
+}
+.accordion-section-title button.accordion-trigger{
+  height: auto !important;
+}
